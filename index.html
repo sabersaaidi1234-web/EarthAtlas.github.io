@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Earth Atlas | Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="css/gallery.css">
+  <script src="js/gallery.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="13"></circle>
+          <ellipse cx="20" cy="20" rx="7" ry="13"></ellipse>
+          <path d="M7 20h26M10 12h20M10 28h20"></path>
+        </svg>
+        <span>Earth Atlas</span>
+      </div>
+      <span class="masthead-label">Photo gallery</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="accent-line"></span> NASA Earth Observatory</p>
+      <h1 id="page-title">Earth, from above.</h1>
+      <p class="intro-text">Explore six views of our planet, from desert dunes to a sweeping Alaskan glacier.</p>
+    </section>
+
+    <section class="viewer" aria-label="Photograph preview">
+      <div id="image" class="stage">
+        <img id="featured-image" src="images/bermejo.jpg" alt="A winding river separates dark green forest from dry, rugged mountains in the Andes.">
+        <div class="stage-shade" aria-hidden="true"></div>
+        <span id="view-number" class="view-number">Featured view</span>
+        <div class="stage-caption" aria-live="polite" aria-atomic="true">
+          <p id="view-region" class="stage-region">Bolivia &amp; Argentina</p>
+          <h2 id="view-title">Bermejo River</h2>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection" aria-labelledby="collection-title" aria-describedby="gallery-help">
+      <div class="collection-heading">
+        <div>
+          <p class="eyebrow">The collection</p>
+          <h2 id="collection-title">Choose a view</h2>
+        </div>
+        <span class="count">06 photographs</span>
+      </div>
+      <p id="gallery-help" class="help">Hover over, tap, or use Tab to focus a photograph and update the preview.</p>
+      <div class="gallery">
+        <figure class="preview" data-title="Bermejo River" data-region="Bolivia &amp; Argentina">
+          <img src="images/bermejo.jpg" alt="A winding river separates dark green forest from dry, rugged mountains in the Andes.">
+          <figcaption><span class="card-number">01</span><span><strong>Bermejo River</strong><small>Bolivia &amp; Argentina</small></span></figcaption>
+        </figure>
+        <figure class="preview" data-title="Simpson Desert" data-region="Australia">
+          <img src="images/simpson.jpg" alt="Parallel reddish sand dunes stretch across a pale desert beside branching dry channels.">
+          <figcaption><span class="card-number">02</span><span><strong>Simpson Desert</strong><small>Australia</small></span></figcaption>
+        </figure>
+        <figure class="preview" data-title="Northern Kalahari" data-region="Southern Africa">
+          <img src="images/kalahari.jpg" alt="A broad aerial view of the Kalahari with dark branching vegetation and scattered clouds.">
+          <figcaption><span class="card-number">03</span><span><strong>Northern Kalahari</strong><small>Southern Africa</small></span></figcaption>
+        </figure>
+        <figure class="preview" data-title="Sierra Vista" data-region="Arizona, United States">
+          <img src="images/sierra.jpg" alt="Dark mountain ridges rise beside a patchwork of streets and dry desert washes.">
+          <figcaption><span class="card-number">04</span><span><strong>Sierra Vista</strong><small>Arizona, United States</small></span></figcaption>
+        </figure>
+        <figure class="preview" data-title="Utah Lake" data-region="Utah, United States">
+          <img src="images/utah.jpg" alt="Pale green Utah Lake lies beside a developed valley and the rugged Wasatch Mountains.">
+          <figcaption><span class="card-number">05</span><span><strong>Utah Lake</strong><small>Utah, United States</small></span></figcaption>
+        </figure>
+        <figure class="preview" data-title="Malaspina Glacier" data-region="Alaska, United States">
+          <img src="images/malaspina.jpg" alt="False-color view of Malaspina Glacier, curved and yellow amid blue-green terrain.">
+          <figcaption><span class="card-number">06</span><span><strong>Malaspina Glacier</strong><small>Alaska, United States</small></span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <p>Earth Atlas <span aria-hidden="true">·</span> Imagery courtesy of NASA Earth Observatory</p>
+      <details>
+        <summary>Image credits</summary>
+        <ul>
+          <li><a href="https://science.nasa.gov/earth/earth-observatory/bermejo-river-146168/">Bermejo River</a></li>
+          <li><a href="https://science.nasa.gov/earth/earth-observatory/simpson-desert-australia-145664/">Simpson Desert</a></li>
+          <li><a href="https://science.nasa.gov/earth/earth-observatory/northern-kalahari-desert-panorama-151026/">Northern Kalahari Desert Panorama</a></li>
+          <li><a href="https://science.nasa.gov/earth/earth-observatory/sierra-vista-152516/">Sierra Vista</a></li>
+          <li><a href="https://science.nasa.gov/earth/earth-observatory/living-in-a-desert-basin-88813/">Living in a Desert Basin</a></li>
+          <li><a href="https://science.nasa.gov/earth/earth-observatory/malaspina-glacier-in-a-riot-of-color-152121/">Malaspina Glacier in a Riot of Color</a></li>
+        </ul>
+        <p>First five images are astronaut photographs from the ISS. Malaspina uses Landsat 9 data in false color. See the linked articles for full credits.</p>
+      </details>
+    </div>
+  </footer>
+</body>
+</html>
